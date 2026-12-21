@@ -1,6 +1,6 @@
 ﻿# Şeker Can Şeker
 
-Meslek lisesi çıkışlı olarak Elektrik-Elektronik kökenli, şu an Marmara Üniversitesi Teknoloji Fakültesi Bilgisayar Mühendisliği 2. sınıfında okuyan bir öğrenciyim. Sahadaki donanım alışkanlığını yazılım mimarisiyle birleştirerek otonom sistemler, görüntü işleme, gömülü yazılım ve robotik kollar üzerine çalışıyorum.
+Elektrik-Elektronik kökenli, şu an Marmara Üniversitesi Teknoloji Fakültesi Bilgisayar Mühendisliği 2. sınıfında okuyan bir geliştiriciyim. Sahadaki donanım alışkanlığını yazılım mimarisiyle birleştirerek otonom sistemler, görüntü işleme, gömülü yazılım ve robotik kollar üzerine çalışıyorum.
 
 Benim için en net karşılık, kodun ekranda kalmayıp sensör, aktüatör ya da kontrol döngüsü üzerinden fiziksel bir tepkiye dönüşmesi. TEKNOFEST ve takım projelerinde de bu yaklaşımı sahaya taşımaya odaklanıyorum.
 
@@ -12,11 +12,11 @@ Benim için en net karşılık, kodun ekranda kalmayıp sensör, aktüatör ya d
 - **[autonomous-drone-tracker](https://github.com/canseker812-ops/autonomous-drone-tracker)**  
   Görüntü işleme ve kontrol tabanlı otonom hedef/drone takip prototipi.
 
-- **[automated-parcel-sorting-system](https://github.com/canseker812-ops/automated-parcel-sorting-system.git)**  
+- **[automated-parcel-sorting-system](https://github.com/canseker812-ops/automated-parcel-sorting-system)**  
   Java Swing ve Maven ile geliştirilmiş otomatik kargo ayrıştırma merkezi masaüstü uygulaması.
 
-- **[RoboTaksi2027](https://github.com/canseker812-ops/RoboTaksi2027)** *(özel repo)*  
-  Robot taksi yazılım geliştirme çalışmaları.
+- **[RoTa-Marmara-Yazilim](https://github.com/RoTa-Marmara-Yazilim)** *(Kurucu)*  
+  Robotaksi 2027 yazılım geliştirme ve ekip içi eğitim/süreç yönetimi için kurduğum GitHub organizasyonu.
 
 ## Çalışma Alanları & Araçlar
 
