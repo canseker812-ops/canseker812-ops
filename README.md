@@ -13,7 +13,7 @@ Benim için en net karşılık, kodun ekranda kalmayıp sensör, aktüatör ya d
   Java Swing ve Maven ile geliştirilmiş otomatik kargo ayrıştırma merkezi masaüstü uygulaması.
 
 - **[RoTa-Marmara-Yazilim](https://github.com/RoTa-Marmara-Yazilim)** *(Kurucu)*  
-  Robotaksi 2027 yazılım altyapısı ve ekip içi Git/dokümantasyon düzeni için kurduğum GitHub organizasyonu.
+  Robotaksi 2027 yazılım altyapısı; ROS 2, Ubuntu 22.04.5 LTS ve Gazebo Classic 11 eğitimleri ile görev takibi özel panolarda yürütülüyor.
 
 ## Çalışma Alanları & Araçlar
 
