@@ -12,7 +12,7 @@ Benim için en net karşılık, kodun ekranda kalmayıp sensör, aktüatör ya d
 - **[autonomous-drone-tracker](https://github.com/canseker812-ops/autonomous-drone-tracker)**  
   Görüntü işleme ve kontrol tabanlı otonom hedef/drone takip prototipi.
 
-- **[automated-parcel-sorting-system]([https://github.com/canseker812-ops/kargo-merkezi](https://github.com/canseker812-ops/automated-parcel-sorting-system))**  
+- **[automated-parcel-sorting-system](https://github.com/canseker812-ops/automated-parcel-sorting-system.git)**  
   Java Swing ve Maven ile geliştirilmiş otomatik kargo ayrıştırma merkezi masaüstü uygulaması.
 
 - **[RoboTaksi2027](https://github.com/canseker812-ops/RoboTaksi2027)** *(özel repo)*  
