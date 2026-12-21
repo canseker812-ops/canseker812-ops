@@ -12,9 +12,6 @@ Benim için en net karşılık, kodun ekranda kalmayıp sensör, aktüatör ya d
 - **[automated-parcel-sorting-system](https://github.com/canseker812-ops/automated-parcel-sorting-system)**  
   Java Swing ve Maven ile geliştirilmiş otomatik kargo ayrıştırma merkezi masaüstü uygulaması.
 
-- **[gemini-terminal-assistant](https://github.com/canseker812-ops/gemini-terminal-assistant)**  
-  `google-genai` SDK tabanlı terminal asistanı.
-
 - **[RoTa-Marmara-Yazilim](https://github.com/RoTa-Marmara-Yazilim)** *(Kurucu)*  
   Robotaksi 2027 yazılım geliştirme ve ekip içi eğitim/süreç yönetimi için kurduğum GitHub organizasyonu.
 
