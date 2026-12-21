@@ -7,13 +7,13 @@ Benim için en net karşılık, kodun ekranda kalmayıp sensör, aktüatör ya d
 ## Öne Çıkan Çalışmalar
 
 - **[marmara-rover-target-tracking](https://github.com/canseker812-ops/marmara-rover-target-tracking)**  
-  Marmara Rover otonom hedef tespit ve hizalama sistemi (Python, YOLO, OpenCV, UART, Arduino UNO).
-
-- **[autonomous-drone-tracker](https://github.com/canseker812-ops/autonomous-drone-tracker)**  
-  Görüntü işleme ve kontrol tabanlı otonom hedef/drone takip prototipi.
+  YOLO, OpenCV, PID ve UART/Arduino UNO hattıyla çalışan hedef tespit ve takip çalışmaları (rover & drone prototipleri).
 
 - **[automated-parcel-sorting-system](https://github.com/canseker812-ops/automated-parcel-sorting-system)**  
   Java Swing ve Maven ile geliştirilmiş otomatik kargo ayrıştırma merkezi masaüstü uygulaması.
+
+- **[gemini-terminal-assistant](https://github.com/canseker812-ops/gemini-terminal-assistant)**  
+  `google-genai` SDK tabanlı terminal asistanı.
 
 - **[RoTa-Marmara-Yazilim](https://github.com/RoTa-Marmara-Yazilim)** *(Kurucu)*  
   Robotaksi 2027 yazılım geliştirme ve ekip içi eğitim/süreç yönetimi için kurduğum GitHub organizasyonu.
