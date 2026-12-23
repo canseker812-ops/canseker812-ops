@@ -15,6 +15,12 @@ Benim için en net karşılık, kodun ekranda kalmayıp sensör, aktüatör ya d
 - **[RoTa-Marmara-Yazilim](https://github.com/RoTa-Marmara-Yazilim)** *(Kurucu)*  
   Robotaksi 2027 yazılım altyapısı; ROS 2, Ubuntu 22.04.5 LTS ve Gazebo Classic 11 eğitimleri ile görev takibi özel panolarda yürütülüyor.
 
+## Diğer çalışmalar
+
+- [Robolig sahnesi](https://github.com/canseker812-ops/robolig-mapping) · Gazebo için koli modelleri ve demo dünyası
+- [Web arayüzleri](https://github.com/canseker812-ops/web-ui-experiments) · HTML ve CSS ile seyahat kartları ve müze galerisi
+- [Python](https://github.com/canseker812-ops/python-fundamentals-notes) ve [Java](https://github.com/canseker812-ops/java-fundamentals-notes) · Konulara göre düzenlenmiş programlama örnekleri
+
 ## Çalışma Alanları & Araçlar
 
 - **Odak:** Otonom sistemler & robotik, yapay zekâ & görüntü işleme, gömülü yazılım
