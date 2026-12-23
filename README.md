@@ -6,7 +6,7 @@ Benim için en net karşılık, kodun ekranda kalmayıp sensör, aktüatör ya d
 
 ## Öne Çıkan Çalışmalar
 
-- **[marmara-rover-target-tracking](https://github.com/canseker812-ops/marmara-rover-target-tracking)**  
+- **[autonomous-drone-tracker](https://github.com/canseker812-ops/autonomous-drone-tracker)**  
   YOLO, OpenCV, PID ve UART/Arduino UNO hattıyla çalışan hedef tespit ve takip çalışmaları (rover & drone prototipleri).
 
 - **[automated-parcel-sorting-system](https://github.com/canseker812-ops/automated-parcel-sorting-system)**  
